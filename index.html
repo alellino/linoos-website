@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinoOS - Esplorare il Computer in Sicurezza</title>
+    <style>
+        /* Reset e Font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background-color: #2f3e46;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #87c38f;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #354f52 0%, #52796f 100%);
+            color: white;
+            padding: 100px 50px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            opacity: 0.9;
+        }
+
+        /* Bottone Download Stiloso */
+        .btn-download {
+            display: inline-block;
+            background-color: #87c38f;
+            color: #2f3e46;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-download:hover {
+            background-color: #cad2c5;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Sezione Caratteristiche */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #2f3e46;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid #52796f;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: #354f52;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        /* Evidenziatore Filosofia */
+        .philosophy-box {
+            background-color: #e0f2f1;
+            border-left: 6px solid #00796b;
+            padding: 30px;
+            margin-bottom: 50px;
+            border-radius: 8px;
+        }
+
+        .philosophy-box h3 {
+            color: #004d40;
+            margin-bottom: 10px;
+        }
+
+        /* Box Allerta Tempo Specifica */
+        .alert-box {
+            background-color: #ebf5df;
+            border-left: 6px solid #87c38f;
+            padding: 20px;
+            margin: 40px 0;
+            border-radius: 0 15px 15px 0;
+            font-style: italic;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2f3e46;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🐧 LinoOS</div>
+        <div>Basato su Linux Mint MATE</div>
+    </header>
+
+    <section class="hero">
+        <h1>Imparare la tecnologia, senza paura.<br>Benvenuti su LinoOS.</h1>
+        <p>Il sistema operativo pre-installabile progettato per far scoprire il vero funzionamento del computer ai bambini, garantendo la tranquillità dei genitori.</p>
+        <a href="https://IL_TUO_LINK_DI_REINDIRIZZAMENTO_QUI.com" class="btn-download">Scarica LinoOS (.ISO)</a>
+    </section>
+
+    <main class="container">
+
+        <div class="philosophy-box">
+            <h3>🌱 La nostra filosofia: Capire il PC, non subirlo</h3>
+            <p>A differenza degli altri sistemi operativi dedicati ai minori che si presentano come "scatole blindate" e limitanti, <strong>LinoOS nasce per far conoscere l'informatica ai bambini</strong>. Vogliamo che imparino a usare file, cartelle e programmi reali, offrendo loro un ambiente di scoperta autentico, ma protetto dagli errori che potrebbero compromettere il computer.</p>
+        </div>
+
+        <h2 class="section-title">Le Colonne di LinoOS</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🛡️ Sicurezza Attiva (No ai Danni accidentalil)</h3>
+                <p>I bambini devono poter sperimentare senza timori. Per questo LinoOS <strong>impedisce l'esecuzione di file binari (.deb) e script di terminale (.sh)</strong>. In questo modo, qualsiasi errore di distrazione o clic su file sconosciuti non potrà mai infettare o rompere l'intero sistema operativo.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🛍️ Tutto il necessario su Flathub</h3>
+                <p>Per i compiti di scuola, il disegno e i piccoli progetti digitali, LinoOS integra lo store di <strong>Flathub</strong>. I bambini hanno accesso immediato a un catalogo ricchissimo di applicazioni pronte all'uso, installabili in autonomia e perfette per stimolare la loro creatività informatica.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⏱️ Gestione del Tempo Condivisa</h3>
+                <p>I genitori possono impostare facilmente un <strong>limite di tempo massimo giornaliero</strong>. Uno strumento educativo trasparente che aiuta i bambini a regolarsi e a gestire l'uso quotidiano della tecnologia senza stress.</p>
+            </div>
+        </div>
+
+        <div class="alert-box">
+            <h3>⏰ Il promemoria per la salute:</h3>
+            <p>Insegnare un uso sano del computer significa anche imparare a fare delle pause. Ogni <strong>45 minuti di utilizzo continuo</strong>, LinoOS mostra una notifica affettuosa a tutto schermo per invitare il bambino a staccarsi momentaneamente dallo schermo:</p>
+            <br>
+            <blockquote style="font-size: 18px; color: #354f52; font-weight: bold; text-align: center;">
+                "È da tanto che stai al PC, vai a guardare un attimo altrove e poi torna qui, ti aspetto!"
+            </blockquote>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 60px;">Specifiche Tecniche</h2>
+        <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+            <p>LinoOS gira in modo fluido anche su computer più vecchi, offrendo un'esperienza reale e formativa a basso costo energetico e hardware.</p>
+            <ul style="margin-top: 20px; margin-left: 20px; gap: 10px; display: flex; flex-direction: column;">
+                <li><strong>Interfaccia Grafica:</strong> MATE Desktop (Interfaccia desktop standard e pulita, ideale per imparare l'uso del computer).</li>
+                <li><strong>Distribuzione Base:</strong> Linux Mint LTS (Affidabilità estrema e stabilità garantita a lungo termine).</li>
+                <li><strong>  Installazione Programmi:</strong>Installazione di programmi permessa solo tramite Flathub, per la totale sicurezza dei bambini!</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LinoOS Project. Creato per guidare i programmatori di domani in totale sicurezza.</p>
+    </footer>
+
+</body>
+</html>
